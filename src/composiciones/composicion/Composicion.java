@@ -60,18 +60,29 @@ public class Composicion {
     }
 
     public void addSolicitud(Solicitud solicitud) {
-        this.solicitudes.add(Solicitud);
+        this.solicitudes.add(solicitud);
     }
 
     public void deleteSolicitud(String nombreInterprete){
         for (Solicitud solicitud1:this.solicitudes) {
          if (solicitud1.getNombreDelInterprete().equals(nombreInterprete)){
-             this.solicitudes.remove(nombreInterprete);
+             this.solicitudes.remove(solicitud1);
              break;
 
          }
         }
         }
 
+    @Override
+    public String toString() {
+        return "Composicion{" +
+                "nombre='" + nombre + '\'' +
+                ", duracionDeLaPistaEnMySegundos=" + duracionDeLaPistaEnMySegundos +
+                ", genero='" + genero + '\'' +
+                ", fechaDeRegistro=" + fechaDeRegistro +
+                ", fechaDeEstreno=" + fechaDeEstreno +
+                getNombresInterpretes()+
+                '}';
     }
 }
+
