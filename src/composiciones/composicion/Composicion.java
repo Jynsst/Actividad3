@@ -49,16 +49,6 @@ public class Composicion {
         this.fechaDeEstreno = fechaDeEstreno;
     }
 
-    public String getNombresInterpretes() {
-      String nombres="Nombres:{";
-        for (Solicitud solicitud1:this.solicitudes){
-            nombres=nombres+solicitud1.getNombreDelInterprete()+", ";
-
-        }
-
-        return nombres+"}";
-    }
-
     public void addSolicitud(Solicitud solicitud) {
         this.solicitudes.add(solicitud);
     }
@@ -81,7 +71,7 @@ public class Composicion {
                 ", genero='" + genero + '\'' +
                 ", fechaDeRegistro=" + fechaDeRegistro +
                 ", fechaDeEstreno=" + fechaDeEstreno +
-                getNombresInterpretes()+
+                ", solicitudes=" + solicitudes +
                 '}';
     }
 }
